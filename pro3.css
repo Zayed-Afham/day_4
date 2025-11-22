@@ -1,0 +1,12 @@
+.box {
+  height: 300px;
+  width: 350px;
+  background-color: burlywood;
+  border: 1px solid black;
+  /* position: absolute; */
+  /* position: relative; */
+  /* position: fixed; */
+  position: sticky;
+  border-radius: 50%;
+  top: 0;
+}

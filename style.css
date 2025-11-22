@@ -1,0 +1,26 @@
+.box {
+  padding: 10px;
+  background-color: lightblue;
+  border: 2px solid black;
+  margin: 5px;
+  color: darkblue;
+  box-shadow: inset 1px 0px 4px 3px black;
+  border-radius: 5px;
+}
+.block {
+  display: block;
+  background-color: lightcoral;
+}
+.inline {
+  display: inline;
+  background-color: lightgreen;
+}
+.inline-block {
+  display: inline-block;
+  background-color: lightgoldenrodyellow;
+  width: 100px;
+  height: 100px;
+}
+.none {
+  display: none;
+}

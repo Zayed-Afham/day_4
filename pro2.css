@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  font-size: larger;
+  border: 2px solid black;
+  align-items: flex-start;
+  flex-direction: row;
+}
+.box {
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  align-content: center;
+  text-align: center;
+  border-radius: 60px;
+}
+#item1 {
+  background-color: lightpink;
+}
+#item2 {
+  background-color: lightseagreen;
+}
+#item3 {
+  background-color: lightsteelblue;
+}
+#item4 {
+  background-color: rgb(21, 27, 27);
+}

@@ -1,0 +1,26 @@
+:root {
+  --main-color: rgb(251, 44, 44);
+  --text-color: rgb(28, 244, 28);
+  --hover-color: rgb(242, 169, 34);
+}
+body {
+  background-color: var(--main-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1 {
+  border-bottom: 3px solid var(--text-color);
+}
+
+button {
+  background-color: var(--main-color);
+  color: var(--text-color);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: var(--hover-color);
+  cursor: pointer;
+  color: brown;
+}
